@@ -105,9 +105,9 @@ install_debian() {
 	11|12|13)
 	    apt update
 	    apt -y install lsb-release wget gnupg apt-transport-https ca-certificates whiptail
-	    wget https://packages.ntop.org/apt/$CODENAME/all/apt-ntop.deb
-	    apt -y install ./apt-ntop.deb
-	    rm -f ./apt-ntop.deb
+	    wget https://packages.ntop.org/apt/$CODENAME/all/apt-ntop$STABLE.deb
+	    apt -y install ./apt-ntop$STABLE.deb
+	    rm -f ./apt-ntop$STABLE.deb
 	    ;;
 	*)
 	    echo "Warning: Debian codename '$CODENAME' ($VERSION) is unsupported."
@@ -128,9 +128,9 @@ install_ubuntu() {
 	26.04|24.04|22.04)
 	    apt update
 	    apt -y install software-properties-common wget whiptail
-	    wget https://packages.ntop.org/apt$STABLE/$OS_VERSION/all/apt-ntop.deb
-	    apt -y install ./apt-ntop.deb
-	    rm ./apt-ntop.deb
+	    wget https://packages.ntop.org/apt$STABLE/$OS_VERSION/all/apt-ntop$STABLE.deb
+	    apt -y install ./apt-ntop$STABLE.deb
+	    rm ./apt-ntop$STABLE.deb
 	    ;;
 	
 	*)
